@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="Taveve — I love AI">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="Taveve">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b0f19"/>
@@ -115,8 +115,8 @@
     <text x="48" y="120" class="sans" font-size="46" font-weight="800" letter-spacing="4" fill="url(#titleGrad)">TAVEVE</text>
 
     <!-- Tagline -->
-    <text x="48" y="152" class="sans" font-size="15" font-weight="400" fill="#cbd5e1">I love AI — crafting intelligent tools, autonomous</text>
-    <text x="48" y="174" class="sans" font-size="15" font-weight="400" fill="#94a3b8">workflows, and modern web products.</text>
+    <text x="48" y="152" class="sans" font-size="15" font-weight="400" fill="#cbd5e1">Crafting intelligent tools, autonomous workflows,</text>
+    <text x="48" y="174" class="sans" font-size="15" font-weight="400" fill="#94a3b8">and modern web products powered by AI.</text>
 
     <!-- Footer metadata -->
     <line x1="48" y1="196" x2="420" y2="196" stroke="#1e293b" stroke-width="1"/>

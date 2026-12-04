@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Taveve — I love AI" src="./assets/banner-dark.svg" width="100%">
+    <img alt="Taveve" src="./assets/banner-dark.svg" width="100%">
   </picture>
 </div>
 
