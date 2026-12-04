@@ -1,28 +1,17 @@
 <div align="center">
-
-# Hi, I'm Taveve 👋
-
-**I love AI** — building smart tools, web products, and practical experiments.
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="Taveve — I love AI" src="./assets/banner-dark.svg" width="100%">
+  </picture>
 </div>
 
----
-
-### What I'm Into
-
-- 🤖 **Artificial Intelligence** — exploring LLMs, AI agents, and intelligent automation
-- 💻 **Product & Web Engineering** — shipping clean, fast, and useful applications
-- 🛠️ **Experiments & Open Source** — learning by building in public
-
-### Focus
-
-```text
-Status   : Building & exploring AI-powered products
-Account  : @ownertaveve
-```
-
----
+<br>
 
 <div align="center">
-  <sub>Thanks for stopping by! More projects coming soon.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.svg">
+    <img alt="Taveve Focus Areas" src="./assets/focus-dark.svg" width="100%">
+  </picture>
 </div>
